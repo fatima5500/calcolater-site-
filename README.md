@@ -1,7 +1,7 @@
 # New Site — Online Calculator
 
-A static, 81-page calculator site: 1 homepage tool + 71 guides (Algebra 7,
-Percent and Decimal 23, Equivalent Fractions 12, New guides 29) + 2 reference
+A static, 82-page calculator site: 1 homepage tool + 72 guides (Algebra 7,
+Percent and Decimal 23, Equivalent Fractions 12, New guides 30) + 2 reference
 pages (prime numbers 1-100, square roots 1-100) + 3 info pages (About,
 Contact, Privacy) + 4 category pages. No build step, no database.
 

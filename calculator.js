@@ -31,6 +31,7 @@ function evaluate(e){
     e=e.replace(/sin\(/g,'sinD(').replace(/cos\(/g,'cosD(').replace(/tan\(/g,'tanD(');
     e=e.replace(/@@ASIN@@\(/g,'asinD(').replace(/@@ACOS@@\(/g,'acosD(').replace(/@@ATAN@@\(/g,'atanD(');
   }
+  e=e.replace(/sinh\(/g,'Math.sinh(').replace(/cosh\(/g,'Math.cosh(').replace(/tanh\(/g,'Math.tanh(');
   e=e.replace(/log\(/g,'Math.log10(').replace(/ln\(/g,'Math.log(').replace(/√\(/g,'Math.sqrt(').replace(/sqrt\(/g,'Math.sqrt(');
   e=e.replace(/cbrt\(/g,'Math.cbrt(').replace(/exp\(/g,'Math.exp(').replace(/abs\(/g,'Math.abs(').replace(/log2\(/g,'Math.log2(');
   e=e.replace(/(\d+(?:\.\d+)?)!/g,'fact($1)').replace(/\^/g,'**');
